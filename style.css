@@ -1,0 +1,1478 @@
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,body{
+
+    width:100%;
+    height:100%;
+    overflow:hidden;
+
+    font-family:Arial,Helvetica,sans-serif;
+
+}
+
+/* ===========================
+   BACKGROUND
+=========================== */
+
+body{
+
+    background:#020617;
+
+}
+
+#background{
+
+    position:fixed;
+
+    width:100%;
+    height:100%;
+
+    background:
+    radial-gradient(circle at top,#1d4ed8 0%,#0f172a 45%,#000000 100%);
+
+    z-index:-5;
+
+}
+
+/* ===========================
+   STARS
+=========================== */
+
+#stars{
+
+    position:fixed;
+
+    width:100%;
+    height:100%;
+
+    z-index:-4;
+
+}
+
+/* ===========================
+   SHOOTING STARS
+=========================== */
+
+#shootingStars{
+
+    position:fixed;
+
+    width:100%;
+    height:100%;
+
+    pointer-events:none;
+
+    z-index:-3;
+
+}
+
+/* ===========================
+   PARTICLES
+=========================== */
+
+#particles{
+
+    position:fixed;
+
+    width:100%;
+    height:100%;
+
+    pointer-events:none;
+
+    z-index:-2;
+
+}
+
+/* ===========================
+   CENTER
+=========================== */
+
+.center{
+
+    position:absolute;
+
+    left:50%;
+    top:50%;
+
+    transform:translate(-50%,-50%);
+
+    text-align:center;
+
+    width:100%;
+
+    padding:20px;
+
+}
+
+/* ===========================
+   TITLE
+=========================== */
+
+#title{
+
+    color:white;
+
+    font-size:70px;
+
+    text-shadow:
+
+    0 0 15px white,
+
+    0 0 35px #60a5fa,
+
+    0 0 70px #60a5fa;
+
+}
+
+/* ===========================
+   SUBTITLE
+=========================== */
+
+#subtitle{
+
+    color:#d1d5db;
+
+    margin-top:180px;
+
+    font-size:24px;
+
+    line-height:1.6;
+    
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+#startBtn{
+
+    margin-top:40px;
+
+    padding:18px 40px;
+
+    border:none;
+
+    border-radius:50px;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    background:linear-gradient(90deg,#2563eb,#60a5fa);
+
+    color:white;
+
+    transition:.4s;
+
+}
+
+#startBtn:hover{
+
+    transform:scale(1.08);
+
+    box-shadow:
+
+    0 0 20px #60a5fa,
+
+    0 0 40px #60a5fa;
+
+}
+
+/* ===========================
+   STAR
+=========================== */
+
+.star{
+
+    position:absolute;
+
+    width:3px;
+
+    height:3px;
+
+    background:white;
+
+    border-radius:50%;
+
+    animation:twinkle 2s infinite alternate;
+
+}
+
+@keyframes twinkle{
+
+    from{
+
+        opacity:.2;
+
+        transform:scale(.5);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1.6);
+
+    }
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+#title{
+
+font-size:42px;
+
+}
+
+#subtitle{
+
+font-size:18px;
+
+}
+
+#startBtn{
+
+font-size:18px;
+
+padding:15px 30px;
+
+}
+
+}
+/* ===========================
+   GLOWING ORB
+=========================== */
+
+#orb{
+
+    position:absolute;
+
+    width:80px;
+
+    height:80px;
+
+    border-radius:50%;
+
+    left:50%;
+
+    top:70%;
+
+    transform:translate(-50%,-50%);
+
+    background:white;
+
+    cursor:pointer;
+
+    box-shadow:
+        0 0 20px white,
+        0 0 50px #4fc3ff,
+        0 0 100px #4fc3ff;
+
+    animation:orbGlow 2s ease-in-out infinite;
+
+    z-index:1000;
+
+}
+
+/* ===========================
+   GLOW EFFECT
+=========================== */
+
+@keyframes orbGlow{
+
+    0%{
+
+        box-shadow:
+            0 0 20px white,
+            0 0 50px #4fc3ff,
+            0 0 100px #4fc3ff;
+
+        transform:translate(-50%,-50%) scale(1);
+
+    }
+
+    50%{
+
+        box-shadow:
+            0 0 35px white,
+            0 0 80px #4fc3ff,
+            0 0 160px #4fc3ff;
+
+        transform:translate(-50%,-50%) scale(1.08);
+
+    }
+
+    100%{
+
+        box-shadow:
+            0 0 20px white,
+            0 0 50px #4fc3ff,
+            0 0 100px #4fc3ff;
+
+        transform:translate(-50%,-50%) scale(1);
+
+    }
+
+}/* ===========================
+   PORTAL
+=========================== */
+
+#portal{
+
+    position:absolute;
+
+    width:220px;
+
+    height:220px;
+
+    left:50%;
+
+    top:50%;
+
+    transform:translate(-50%,-50%);
+
+    border-radius:50%;
+
+    border:6px solid #66ccff;
+
+    box-shadow:
+        0 0 30px #66ccff,
+        0 0 80px #66ccff,
+        inset 0 0 30px #66ccff;
+
+    animation:portalSpin 8s linear infinite;
+
+    cursor:pointer;
+
+    z-index:999;
+
+}
+
+@keyframes portalSpin{
+
+    from{
+
+        transform:translate(-50%,-50%) rotate(0deg);
+
+    }
+
+    to{
+
+        transform:translate(-50%,-50%) rotate(360deg);
+
+    }
+
+}/* ===========================
+   ORB TRAIL
+=========================== */
+
+.trail{
+
+    position:absolute;
+
+    width:10px;
+
+    height:10px;
+
+    border-radius:50%;
+
+    background:#7dd3fc;
+
+    pointer-events:none;
+
+    box-shadow:
+        0 0 10px #7dd3fc,
+        0 0 20px #38bdf8;
+
+    animation:trailFade .8s linear forwards;
+
+}
+
+@keyframes trailFade{
+
+    from{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+    to{
+
+        opacity:0;
+
+        transform:scale(0);
+
+    }
+
+}/* ===========================
+   PORTAL
+=========================== */
+
+#portal{
+
+    position:absolute;
+
+    width:0;
+
+    height:0;
+
+    left:50%;
+
+    top:50%;
+
+    transform:translate(-50%,-50%);
+
+    border-radius:50%;
+
+    border:6px solid #4fc3ff;
+
+box-shadow:
+0 0 40px #7de3ff,
+0 0 90px #4fc3ff,
+0 0 160px #1d9fff,
+inset 0 0 45px white;
+
+    background:radial-gradient(circle,#9fe8ff 0%,#1c7fff 45%,#001020 100%);
+
+    transition:1.5s;
+
+    cursor:pointer;
+
+    z-index:999;
+
+}
+
+.portalOpen{
+
+    width:220px !important;
+
+    height:220px !important;
+
+    animation:portalSpin 6s linear infinite;
+
+}
+
+@keyframes portalSpin{
+
+from{
+
+transform:translate(-50%,-50%) rotate(0deg);
+
+}
+
+to{
+
+transform:translate(-50%,-50%) rotate(360deg);
+
+}
+
+}#portal::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:120px;
+
+    height:120px;
+
+    left:50%;
+
+    top:50%;
+
+    transform:translate(-50%,-50%);
+
+    border-radius:50%;
+
+background:radial-gradient(circle,
+    rgba(255,255,255,.35) 0%,
+    #7de3ff 30%,
+    #4fc3ff 60%,
+    transparent 100%);
+
+    animation:portalPulse 2s ease-in-out infinite;
+
+}
+
+#portal::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:-18px;
+
+    border-radius:50%;
+
+    border:3px dashed #8fe9ff;
+
+    animation:portalRotate 4s linear infinite;
+
+    opacity:.9;
+
+}
+
+@keyframes portalPulse{
+
+0%{
+
+transform:translate(-50%,-50%) scale(.9);
+
+filter:brightness(1);
+
+}
+
+50%{
+
+transform:translate(-50%,-50%) scale(1.08);
+
+filter:brightness(1.8);
+
+}
+
+100%{
+
+transform:translate(-50%,-50%) scale(.9);
+
+filter:brightness(1);
+
+}
+
+}
+
+@keyframes portalRotate{
+
+from{
+
+transform:rotate(0deg);
+
+}
+
+to{
+
+transform:rotate(360deg);
+
+}
+
+}/* ===========================
+   PORTAL ZOOM
+=========================== */
+
+.portalZoom{
+
+    transition:0.5s ease;
+
+    transform:translate(-50%,-50%) scale(25) !important;
+
+    opacity:1;
+
+filter:brightness(1.1);
+}/* ===========================
+   SCREEN GLOW
+=========================== */
+
+#screenGlow{
+
+    position:fixed;
+
+    inset:0;
+
+    background:radial-gradient(circle,#4fc3ff 0%,#0b1d4d 45%,black 100%);
+
+    opacity:0;
+
+    pointer-events:none;
+
+    transition:1.5s;
+
+    z-index:9998;
+
+}/* ==========================
+   SCENE 5 - ANTARCTICA
+========================== */
+
+#scene5{
+
+opacity:1;
+transition:opacity 2s ease;
+
+animation: scene5Zoom 18s ease-in-out forwards;
+
+transform-origin: center;
+
+    position:fixed;
+
+    inset:0;
+
+    display:none;
+
+    opacity:1;
+
+transition:opacity 2s ease;
+
+    overflow:hidden;
+
+    background:url("scene5.png.png") center center/cover no-repeat;
+
+    z-index:99999;
+
+}#scene5Title{
+
+    position:absolute;
+
+    top:50%;
+
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    width:80%;
+
+    text-align:center;
+
+    color:white;
+
+    font-size:58px;
+
+    font-weight:bold;
+
+    text-shadow:0 0 25px rgba(255,255,255,.9);
+
+    z-index:10;
+
+    opacity:0;
+
+    animation:scene5Text 2s forwards;
+
+    animation-delay:1s;
+
+}
+
+@keyframes scene5Text{
+
+    from{
+
+        opacity:0;
+
+        transform:translate(-50%,-30%);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translate(-50%,-50%);
+
+    }
+
+}@keyframes scene5Zoom{
+
+    from{
+
+        transform:scale(1);
+
+    }
+
+    to{
+
+        transform:scale(1.08);
+
+    }
+
+}#snow{
+
+    position:absolute;
+
+    inset:0;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+    z-index:90;
+
+}
+
+.snowflake{
+
+    position:absolute;
+
+    top:-20px;
+
+    width:6px;
+
+    height:6px;
+
+    background:white;
+
+    border-radius:50%;
+
+    box-shadow:0 0 8px white;
+
+    animation:snowFall linear infinite;
+
+}
+
+@keyframes snowFall{
+
+    from{
+
+        transform:translateY(-20px);
+
+    }
+
+    to{
+
+        transform:
+        translateY(110vh)
+        translateX(40px);
+
+    }
+
+}#snow{
+
+    position:absolute;
+
+    inset:0;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+    z-index:90;
+
+}
+
+.snowflake{
+
+    position:absolute;
+
+    top:-20px;
+
+    width:4px;
+
+    height:4px;
+
+    background:white;
+
+    border-radius:50%;
+
+    opacity:.8;
+
+    box-shadow:0 0 8px white;
+
+    animation:snowFall linear infinite;
+
+}
+
+@keyframes snowFall{
+
+    from{
+
+        transform:translateY(-20px);
+
+    }
+
+    to{
+
+        transform:translateY(110vh) translateX(40px);
+
+    }
+
+}/* ==========================
+   SCENE 6
+========================== */
+
+#scene6{
+
+    position:fixed;
+
+    inset:0;
+
+    display:none;
+
+    overflow:hidden;
+
+    opacity:0;
+
+    transition:opacity 2s ease;
+
+    background:
+    radial-gradient(circle at top,#ffe8a3 0%,#ffb6c1 45%,#ff7eb3 100%);
+
+    z-index:100000;
+
+}
+
+/* TITLE */
+
+#scene6Title{
+
+    transition:opacity 1s ease;
+
+    position:absolute;
+
+    top:18%;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    color:white;
+
+    font-size:60px;
+
+    font-weight:bold;
+
+    text-align:center;
+
+    width:90%;
+
+    opacity:0;
+
+    text-shadow:
+    0 0 20px white,
+    0 0 45px gold;
+
+    animation:scene6Text 2s forwards;
+
+    animation-delay:2s;
+
+}
+
+@keyframes scene6Text{
+
+from{
+
+opacity:0;
+
+transform:translate(-50%,20px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translate(-50%,0);
+
+}
+
+}
+
+/* Sparkles */
+
+#sparkles{
+    position:absolute;
+    inset:0;
+    overflow:hidden;
+    pointer-events:none;
+    z-index:10;
+}
+.sparkle{
+
+    position:absolute;
+
+    width:18px;
+    height:18px;
+
+    border-radius:50%;
+
+    background:radial-gradient(
+        circle,
+        rgba(255,255,255,.95) 0%,
+        #ffe066 35%,
+        rgba(255,215,0,.35) 70%,
+        transparent 100%
+    );
+
+    filter:blur(2px);
+
+    box-shadow:
+        0 0 20px #ffd86b,
+        0 0 45px #ffe066,
+        0 0 80px rgba(255,215,0,.5);
+
+    animation:sparkleFloat linear forwards;
+
+}
+
+/* Balloons */
+
+#balloons{
+
+    position:absolute;
+
+    inset:0;
+
+    overflow:hidden;
+
+}.balloon{
+
+    position:absolute;
+
+     z-index:20;
+    width:70px;
+    height:90px;
+
+    border-radius:50% 50% 48% 48%;
+
+    animation:balloonFloat 7s linear forwards;
+
+    box-shadow:
+        inset -8px -12px 18px rgba(0,0,0,.15),
+        inset 10px 10px 18px rgba(255,255,255,.35),
+        0 0 15px rgba(255,255,255,.25);
+
+}
+
+.balloon::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:18px;
+    height:18px;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,.45);
+
+    top:16px;
+    left:14px;
+
+    filter:blur(1px);
+
+}
+
+.balloon::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:2px;
+    height:90px;
+
+    background:rgba(255,255,255,.65);
+
+    left:50%;
+    top:88px;
+
+}
+
+@keyframes balloonFloat{
+
+    0%{
+        transform:translate(0,110vh) rotate(-4deg);
+        opacity:0;
+    }
+
+    10%{
+        opacity:1;
+    }
+
+    25%{
+        transform:translate(-15px,75vh) rotate(2deg);
+    }
+
+    50%{
+        transform:translate(15px,35vh) rotate(-2deg);
+    }
+
+    75%{
+        transform:translate(-10px,-5vh) rotate(3deg);
+    }
+
+    100%{
+        transform:translate(10px,-140px) rotate(-3deg);
+        opacity:0;
+    }
+
+}@keyframes sparkleFloat{
+
+    from{
+        transform:translateY(100vh);
+        opacity:0;
+    }
+
+    20%{
+        opacity:1;
+    }
+
+    80%{
+        opacity:1;
+    }
+
+    to{
+        transform:translateY(-20vh);
+        opacity:0;
+    }
+
+}/* ==========================
+   SCENE 6 ENDING
+========================== */
+
+#goldGlow{
+
+    position:absolute;
+
+    inset:0;
+
+    background:radial-gradient(
+        circle,
+        rgba(255,220,120,0) 0%,
+        rgba(255,220,120,.25) 45%,
+        rgba(255,220,120,.9) 100%
+    );
+
+    opacity:0;
+
+    transform:scale(1);
+
+    transition:
+        opacity 2s ease,
+        transform 2.5s ease;
+
+    pointer-events:none;
+
+    z-index:30;
+
+}
+
+#scene6Ending{
+
+    position:absolute;
+
+    top:50%;
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    width:80%;
+
+    text-align:center;
+
+    color:white;
+
+    font-size:58px;
+
+    font-weight:bold;
+
+    line-height:1.3;
+
+    text-shadow:
+        0 0 20px white,
+        0 0 45px gold;
+
+    opacity:0;
+
+    transition:opacity 1.5s ease;
+
+    z-index:40;
+
+}/* =====================================
+            SCENE 7
+===================================== */
+
+#scene7{
+
+    position:fixed;
+
+    inset:0;
+
+    display:none;
+
+    opacity:0;
+
+    overflow:hidden;
+
+    transition:opacity 2s ease;
+
+    background:
+    radial-gradient(circle at top,
+    #12234b 0%,
+    #081427 45%,
+    #02040a 100%);
+
+    z-index:100001;
+
+}
+
+/* Magical particles */
+
+#wishParticles{
+
+    position:absolute;
+
+    inset:0;
+
+    overflow:hidden;
+
+}
+
+/* Star */
+
+#wishStar{
+
+    position:absolute;
+
+    left:50%;
+
+    top:18%;
+
+    width:14px;
+
+    height:14px;
+
+    border-radius:50%;
+
+    background:white;
+
+    transform:translateX(-50%);
+
+    box-shadow:
+
+        0 0 20px white,
+        0 0 40px gold,
+        0 0 80px gold;
+
+    opacity:0;
+
+}
+
+/* Card */
+
+#wishCard{
+
+    position:absolute;
+
+    left:50%;
+    top:56%;
+
+    width:680px;
+
+    padding:55px 60px;
+
+    transform:translate(-50%,-50%) scale(.82);
+
+    background:
+    linear-gradient(
+        180deg,
+        #fffef9 0%,
+        #fff8e7 100%
+    );
+
+    border:3px solid #e8c86a;
+
+    border-radius:28px;
+
+    box-shadow:
+        0 35px 80px rgba(0,0,0,.45),
+        0 0 40px rgba(255,215,100,.25);
+
+    opacity:0;
+
+    animation:
+        floatCard 5s ease-in-out infinite;
+
+}
+
+/* Header */
+
+.cardHeader{
+
+    text-align:center;
+
+    font-size:32px;
+
+    color:#d39b00;
+
+    margin-bottom:28px;
+
+    font-weight:bold;
+
+}
+
+/* Text */
+
+#wishContent{
+
+    color:#333;
+
+    font-size:26px;
+
+    line-height:1.9;
+
+    text-align:center;
+
+}@keyframes starGlow{
+
+    from{
+
+        opacity:0;
+
+        transform:
+        translateX(-50%)
+        scale(.6);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+        translateX(-50%)
+        scale(1.4);
+
+    }
+
+}
+
+@keyframes cardRise{
+
+    from{
+
+        opacity:0;
+
+        transform:
+        translate(-50%,120px)
+        scale(.82);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+        translate(-50%,-50%)
+        scale(1);
+
+    }
+
+}@keyframes floatCard{
+
+    0%{
+
+        transform:
+        translate(-50%,-50%)
+        translateY(0);
+
+    }
+
+    50%{
+
+        transform:
+        translate(-50%,-50%)
+        translateY(-8px);
+
+    }
+
+    100%{
+
+        transform:
+        translate(-50%,-50%)
+        translateY(0);
+
+    }
+
+}.line{
+
+    opacity:0;
+
+    transform:translateY(20px);
+
+    transition:
+        opacity .8s ease,
+        transform .8s ease;
+
+}
+
+.line.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+.highlight{
+
+    font-weight:bold;
+
+    color:#c99000;
+
+    font-size:30px;
+
+}#scene8{
+
+    position:fixed;
+
+    inset:0;
+
+    display:none;
+
+    opacity:0;
+
+    transition:2s;
+
+    overflow:hidden;
+
+    background:
+radial-gradient(circle at center,
+#6b4208 0%,
+#3a1805 40%,
+#17060a 100%);
+
+    z-index:100002;
+
+}
+
+#fireworks{
+
+    position:absolute;
+
+    inset:0;
+
+    z-index:1;
+
+    overflow:hidden;
+
+}
+
+#finalMessage{
+
+    position:absolute;
+
+    left:50%;
+    top:50%;
+
+    transform:translate(-50%,-50%);
+
+    width:70%;
+
+    max-width:900px;
+
+    text-align:center;
+
+    color:white;
+
+    z-index:9999;
+
+    opacity:1;
+
+}
+#finalMessage h1{
+
+    font-size:48px;
+
+    color:#ffe27a;
+
+    text-shadow:
+        0 0 10px #fff,
+        0 0 25px gold,
+        0 0 60px #ffcc33,
+        0 0 100px #ffb300;
+
+    margin-bottom:30px;
+
+}
+
+
+#finalMessage p{
+
+    font-size:22px;
+
+    line-height:2;
+
+    color:#fff8d6;
+
+    text-shadow:
+        0 0 10px rgba(255,220,120,.6);
+
+}#finalSparkles{
+
+    position:absolute;
+
+    inset:0;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+}.finalSpark{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    background:radial-gradient(circle,
+    white 0%,
+    #ffe066 30%,
+    rgba(255,215,0,.4) 70%,
+    transparent);
+
+    filter:blur(1px);
+
+    box-shadow:
+        0 0 15px gold,
+        0 0 35px gold;
+
+    animation:
+        finalSparkFloat linear forwards;
+
+}@keyframes finalSparkFloat{
+
+    from{
+
+        transform:
+        translateY(120vh)
+        scale(.6);
+
+        opacity:0;
+
+    }
+
+    20%{
+
+        opacity:1;
+
+    }
+
+    80%{
+
+        opacity:1;
+
+    }
+
+    to{
+
+        transform:
+        translateY(-20vh)
+        scale(1.2);
+
+        opacity:0;
+
+    }
+
+}
